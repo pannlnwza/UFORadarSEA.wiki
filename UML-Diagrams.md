@@ -1,8 +1,7 @@
 ## Class Diagram
-[[/screenshots/diagrams/uml.png|UML Class Diagram]]
+![](https://github.com/pannlnwza/UFORadarSEA/blob/main/screenshots/diagrams/uml.png)
 
 
 ## Sequence Diagram
 ### When the user selects Histogram from Combobox and Create Graph.
 
-![Sequence Diagram](../../screenshots/diagrams/sequence.png)
